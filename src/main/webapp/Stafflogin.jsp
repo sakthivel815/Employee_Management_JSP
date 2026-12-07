@@ -7,7 +7,7 @@
 <title>Staff Login</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
-<body>
+<body >
 <div class="row">
 <div class="col-6">
 
@@ -20,7 +20,7 @@
 <input class="form-control mt-2" type="text" placeholder="Enter your password" name="password" required>
 
 <button class="btn btn-primary text-white w-100 mt-2 btn-outline-success" type="submit">Login</button>
-<p class="text-center mt-2">Do not have an account?<a href="AdminRegister.jsp" class ="btn btn-warning">Sign up</a>
+<p class="text-center mt-2">Do not have an account?<a href="StaffRegister.jsp" class ="btn btn-warning">Sign up</a>
 </form>
 </div>
 </div>

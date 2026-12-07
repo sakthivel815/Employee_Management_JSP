@@ -25,7 +25,7 @@
 <input class="form-control mt-2" type="text" placeholder="Enter your Email" name="email" required>
 
 <button class="btn btn-primary text-white w-100 mt-2 btn-outline-success" type="submit">Register</button>
-<p class="mt-2 text-center">Do have an Account ?<a class="btn btn-warning" href="Adminlogin.jsp">Sign in</a></p>
+<p class="mt-2 text-center">Do have an Account ?<a class="btn btn-warning" href="Stafflogin.jsp">Sign in</a></p>
 </form>
 </div>
 </div>
